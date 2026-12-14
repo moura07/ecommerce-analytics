@@ -1,4 +1,4 @@
-# 📊 Análise de Vendas de um E-commerce Brasileiro
+# Análise de Vendas de um E-commerce Brasileiro
 
 Este projeto realiza uma análise completa de dados de um e-commerce brasileiro utilizando o dataset público da Olist, com foco em construir um pipeline analítico organizado e entregar insights por meio de SQL e Power BI.
 
@@ -6,7 +6,7 @@ O projeto foi desenvolvido seguindo a arquitetura **Medallion (Bronze → Silver
 
 ---
 
-## 📂 Fonte dos Dados
+## Fonte dos Dados
 
 Dataset disponível em:
 
@@ -14,39 +14,39 @@ https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
 
 ---
 
-## 🎯 Objetivo do Projeto
+## Objetivo do Projeto
 
-- Estruturar um pipeline de dados do início ao fim  
-- Realizar limpeza e preparação de dados com Python  
-- Criar KPIs e análises com SQL (PostgreSQL)  
-- Desenvolver um dashboard executivo no Power BI  
-- Documentar todo o processo de forma reproduzível  
-
----
-
-## ❓ Perguntas de Negócio Respondidas
-
-- Qual o faturamento total do e-commerce?  
-- Quantos pedidos foram realizados?  
-- Qual o ticket médio por pedido?  
-- Como o faturamento evoluiu ao longo do tempo?  
-- Quais estados concentram maior receita?  
-- Quais categorias de produtos mais faturam?  
+- Estruturar um pipeline de dados do início ao fim
+- Realizar limpeza e preparação de dados com Python
+- Criar KPIs e análises com SQL (PostgreSQL)
+- Desenvolver um dashboard executivo no Power BI
+- Documentar todo o processo de forma reproduzível
 
 ---
 
-## 🛠️ Ferramentas Utilizadas
+## Perguntas de Negócio Respondidas
 
-- Python (Pandas)  
-- Jupyter Notebook (Google Colab)  
-- SQL (PostgreSQL)  
-- DBeaver  
-- Power BI  
-- Git e GitHub  
+- Qual o faturamento total do e-commerce?
+- Quantos pedidos foram realizados?
+- Qual o ticket médio por pedido?
+- Como o faturamento evoluiu ao longo do tempo?
+- Quais estados concentram maior receita?
+- Quais categorias de produtos mais faturam?
 
 ---
 
-## 📁 Estrutura do Projeto
+## Ferramentas Utilizadas
+
+- Python (Pandas)
+- Jupyter Notebook (Google Colab)
+- SQL (PostgreSQL)
+- DBeaver
+- Power BI
+- Git e GitHub
+
+---
+
+## Estrutura do Projeto
 
 ```text
 ecommerce-analytics/
@@ -92,32 +92,32 @@ ecommerce-analytics/
 ```
 ---
 
-## 📊 Principais Resultados
+## Principais Resultados
 
-- Receita total: aproximadamente **R$ 444 milhões**  
-- Total de pedidos: aproximadamente **98,7 mil**  
-- Ticket médio por pedido: aproximadamente **R$ 4,5 mil**  
-- Estado com maior faturamento: **São Paulo**  
-- Categoria líder em faturamento: **Health & Beauty**  
+- Receita total: aproximadamente **R$ 444 milhões**
+- Total de pedidos: aproximadamente **98,7 mil**
+- Ticket médio por pedido: aproximadamente **R$ 4,5 mil**
+- Estado com maior faturamento: **São Paulo**
+- Categoria líder em faturamento: **Health & Beauty**
 
 ---
 
-## ▶️ Como Reproduzir o Projeto
+## ▶ Como Reproduzir o Projeto
 
 Para executar este projeto localmente, siga os passos abaixo:
 
-1. Baixe os dados brutos no Kaggle:  
+1. Baixe os dados brutos no Kaggle:
    https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
 
-2. Extraia os arquivos CSV e mova para o diretório:  
+2. Extraia os arquivos CSV e mova para o diretório:
    `01_bronze/olist_raw/`
 
-3. Execute o notebook de tratamento e análise em:  
+3. Execute o notebook de tratamento e análise em:
    `02_silver/notebooks/01_eda_limpeza.ipynb`
 
 4. Importe os dados tratados para um banco PostgreSQL
 
-5. Execute os scripts SQL disponíveis em:  
+5. Execute os scripts SQL disponíveis em:
    `03_gold/sql/`
 
 6. Abra o arquivo do Power BI para visualizar o dashboard final
